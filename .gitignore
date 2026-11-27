@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.venv/
+assets/*.mp4
+assets/*.crdownload
+assets/*.winmd
