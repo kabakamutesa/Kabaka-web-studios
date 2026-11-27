@@ -4,7 +4,7 @@ import { dirname, join } from 'node:path';
 import matter from 'gray-matter';
 import { marked } from 'marked';
 
-const SITE = 'https://kabakawebstudios.co.ke';
+const SITE = 'https://kabakawebstudio.co.ke';
 const BRAND = 'KABAKA Web Studio';
 const OUT = 'dist';
 const PER_PAGE = 12;
